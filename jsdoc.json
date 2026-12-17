@@ -1,0 +1,16 @@
+{
+  "plugins": [],
+  "source": {
+    "include": ["index.js", "controller", "model", "server", "view"],
+    "includePattern": ".+\\.js$",
+    "excludePattern": "docs"
+  },
+  "templates": {
+    "cleverLinks": false,
+    "monospaceLinks": false
+  },
+  "opts": {
+    "recurse": true,
+    "destination": "./docs"
+  }
+}

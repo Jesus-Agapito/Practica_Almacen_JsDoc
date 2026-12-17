@@ -1,0 +1,19 @@
+.acciones-iconos {
+    visibility: hidden;
+}
+
+tr:hover .acciones-iconos {
+    visibility: visible;
+}
+
+.acciones-iconos span {
+    cursor: pointer;
+}
+
+input:user-invalid {
+    border: 2px dashed red;
+}
+
+.error {
+    color: red;
+}
